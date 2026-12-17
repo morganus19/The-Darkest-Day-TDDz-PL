@@ -16,6 +16,7 @@
 @999001 = ~Calimshycki zbój~
 @999002 = ~Obywatel Calimshanu~
 @999003 = ~Calimshycki dozorca~
+@999004 = ~Calimshytka~
 
 @999992 = ~Nareszcie ciê wyœledziliœmy, Robillardzie z „Morskiego Chochlika”!~
 @999993 = ~Kim jesteœcie i czego od niego chcecie?~
@@ -36,9 +37,9 @@
 
 Rozmawia³em z niejakim Bellachem, który udzieli³ mi kilku informacji. Jak wspomnia³, kr¹¿¹ pog³oski, ¿e za morderstwami z Riatavin mo¿e staæ Artemis Entreri z Calimportu. Sam nie jestem jednak tego taki pewien – nie ma na to bowiem ¿adnych dowodów poza faktem, ¿e zabójstwa by³y niezwykle „czyste”.~ ~Zabójstwa w Riatavin
 
-Rozmawia³am z niejakim Bellachem, który udzieli³ mi kilku informacji. Jak wspomnia³, kr¹¿¹ pog³oski, ¿e za morderstwami z Riatavin mo¿e staæ Artemis Entreri z Calimportu. Sama nie jestem jednak tego taka pewna – nie ma na to bowiem ¿adnych dowodów poza faktem, ¿e zabójstwa by³y niezwykle „czyste”.~ //BAURIAN.DLG
+Rozmawia³am z niejakim Bellachem, który udzieli³ mi kilku informacji. Jak wspomnia³, kr¹¿¹ pog³oski, ¿e za morderstwami z Riatavin mo¿e staæ Artemis Entreri z Calimportu. Sama nie jestem jednak tego taka pewna – nie ma na to bowiem ¿adnych dowodów poza faktem, ¿e zabójstwa by³y niezwykle „czyste”.~
 
-
+//BAURIAN.DLG
 @50101 = ~Wyprawa do Carceri
 
 Dotar³em do œwiata zwanego Carceri. Kraina ta jest jeszcze nieodkryta, ale z tego, co widzê, sk³ada siê z odizolowanych skrawków l¹du otoczonych bezdennymi przepaœciami.~ ~Wyprawa do Carceri
@@ -53,9 +54,9 @@ Baurian, kap³an Talosa, sprowadzi³ mnie do krainy Carceri. Muszê tu pokonaæ demo
 
 W³asnorêcznie uwolni³em banshee od jej mêki, lecz z³o ju¿ siê dokona³o. W nieodleg³ej przysz³oœci w czeluœciach piekie³ odrodzi siê demon. Jeœli chcê go zg³adziæ w najwra¿liwszym stadium jego materialnego bytu i zdobyæ szpon, który zapewni mi postaæ drowa, muszê udaæ siê do samego j¹dra planety. Kap³ani Talosa prawdopodobnie wiedz¹ na ten temat wiêcej. Ich œwi¹tynia mo¿e byæ dobrym punktem wyjœcia do rozpoczêcia poszukiwañ.~ ~Zabicie banshee
 
-W³asnorêcznie uwolni³am banshee od jej mêki, lecz z³o ju¿ siê dokona³o. W nieodleg³ej przysz³oœci w czeluœciach piekie³ odrodzi siê demon. Jeœli chcê go zg³adziæ w najwra¿liwszym stadium jego materialnego bytu i zdobyæ szpon, który zapewni mi postaæ drowa, muszê udaæ siê do samego j¹dra planety. Kap³ani Talosa prawdopodobnie wiedz¹ na ten temat wiêcej. Ich œwi¹tynia mo¿e byæ dobrym punktem wyjœcia do rozpoczêcia poszukiwañ.~ //CAVDIEAR.DLG
+W³asnorêcznie uwolni³am banshee od jej mêki, lecz z³o ju¿ siê dokona³o. W nieodleg³ej przysz³oœci w czeluœciach piekie³ odrodzi siê demon. Jeœli chcê go zg³adziæ w najwra¿liwszym stadium jego materialnego bytu i zdobyæ szpon, który zapewni mi postaæ drowa, muszê udaæ siê do samego j¹dra planety. Kap³ani Talosa prawdopodobnie wiedz¹ na ten temat wiêcej. Ich œwi¹tynia mo¿e byæ dobrym punktem wyjœcia do rozpoczêcia poszukiwañ.~
 
-
+//CAVDIEAR.DLG
 @50104 = ~Zabójstwa w Riatavin
 
 Zabójca, Artemis Entreri, wreszcie poniós³ zas³u¿on¹ karê – pad³ martwy na moich oczach. Kilka s³ów, które wypowiedzia³, wci¹¿ dŸwiêczy mi w uszach. WyraŸnie – jak nigdy dot¹d – oœwiadczy³, ¿e to nie by³o nasze ostatnie spotkanie i ¿e nigdy ju¿ nie zaznam spokoju. Ktoœ móg³by uznaæ tê groŸbê za czcze s³owa, ale Entreri s³ynie z tego, ¿e takowych nie wyg³asza.~
@@ -64,6 +65,7 @@ Zabójca, Artemis Entreri, wreszcie poniós³ zas³u¿on¹ karê – pad³ martwy na moich
 @50106 = ~Najmroczniejszy Dzieñ
 
 Najmroczniejszy Dzieñ dobieg³ koñca.~
+
 @50116 = ~Dom Mary Magus~
 
 //DRAGGLD1.DLG
@@ -71,9 +73,9 @@ Najmroczniejszy Dzieñ dobieg³ koñca.~
 
 W jaskini Bregan D'aerthe natrafi³em na z³otego smoka. Mimo podjêtych przez smoka prób pokojowego wyjœcia z sytuacji, nasz wygl¹d mrocznych elfów sprowokowa³ jaszczura do ataku.~ ~Spotkanie ze smokiem
 
-W jaskini Bregan D'aerthe natrafi³am na z³otego smoka. Mimo podjêtych przez smoka prób pokojowego wyjœcia z sytuacji, nasz wygl¹d mrocznych elfów sprowokowa³ jaszczura do ataku.~ //KARAN01.DLG
+W jaskini Bregan D'aerthe natrafi³am na z³otego smoka. Mimo podjêtych przez smoka prób pokojowego wyjœcia z sytuacji, nasz wygl¹d mrocznych elfów sprowokowa³ jaszczura do ataku.~
 
-
+//KARAN01.DLG
 @50107 = ~Najmroczniejszy Dzieñ
 
 Wygl¹da na to, ¿e nawet po wykonaniu ostatnich zadañ, ten nieustanny koszmar wcale nie dobieg³ koñca. Gdzieœ w oddali czai siê jeszcze wiêcej z³a i wygl¹da na to, ¿e Najwy¿szy Zakon chce ze mn¹ o nim porozmawiaæ.~
@@ -83,9 +85,9 @@ Wygl¹da na to, ¿e nawet po wykonaniu ostatnich zadañ, ten nieustanny koszmar wca
 
 Spotka³em starszego elfa imieniem Sandrain, który ¿yje w odosobnieniu, pokutuj¹c za zbrodnie swoich przodków. Ostrzeg³ mnie przed niebezpieczeñstwami, jakie stanowi¹ banshee i zaoferowa³ swoj¹ pomoc. Obawiam siê, ¿e pozbycie siê tego ducha mo¿e naraziæ go na ataki innych stworzeñ. Mimo to muszê zrobiæ, co konieczne, by zakoñczyæ swoj¹ misjê.~ ~Zabicie banshee
 
-Spotka³am starszego elfa imieniem Sandrain, który ¿yje w odosobnieniu, pokutuj¹c za zbrodnie swoich przodków. Ostrzeg³ mnie przed niebezpieczeñstwami, jakie stanowi¹ banshee i zaoferowa³ swoj¹ pomoc. Obawiam siê, ¿e pozbycie siê tego ducha mo¿e naraziæ go na ataki innych stworzeñ. Mimo to muszê zrobiæ, co konieczne, by zakoñczyæ swoj¹ misjê.~ //ZCAPWARN.DLG
+Spotka³am starszego elfa imieniem Sandrain, który ¿yje w odosobnieniu, pokutuj¹c za zbrodnie swoich przodków. Ostrzeg³ mnie przed niebezpieczeñstwami, jakie stanowi¹ banshee i zaoferowa³ swoj¹ pomoc. Obawiam siê, ¿e pozbycie siê tego ducha mo¿e naraziæ go na ataki innych stworzeñ. Mimo to muszê zrobiæ, co konieczne, by zakoñczyæ swoj¹ misjê.~
 
-
+//ZCAPWARN.DLG
 @50108 = ~Najmroczniejszy Dzieñ
 
 Wygl¹da na to, ¿e nelantherscy piraci zaatakowali Doki Athkatli bez wyraŸnego powodu. Mimo to nie opuszcza³o mnie odczucie, ¿e s¹ zdecydowani zabiæ ka¿dego w zasiêgu swego wzroku, zatem starcie by³o nieuniknione. Nie mo¿na jednak by³o oprzeæ siê wra¿eniu, ¿e pozostaj¹ pod wp³ywem jakiegoœ potê¿nego Ÿród³a – tego samego, które bez w¹tpienia stoi za fa³szywymi oskar¿eniami wobec mnie.~
@@ -125,11 +127,11 @@ Wygl¹da na to, ¿e nelantherscy piraci zaatakowali Doki Athkatli bez wyraŸnego po
 @10017 = ~Có¿ zatem teraz, panie?~
 @10018 = ~Cha, cha! O tak, podoba mi siê brzmienie s³owa „panie”. Doprawdy, ten jak¿e prosty klejnot zdzia³a³ cuda. Dziêki niemu wszystkie si³y Riatavin ugiê³y siê przed moj¹ wol¹. Wystarczy jedno moje s³owo, a rusz¹ na wojnê z Athkatl¹, rozumiesz? Tobie jednej oszczêdzi³em podporz¹dkowania, potrzebowa³em ciê bowiem do wykonania zadañ.~
 @10019 = ~Zawarliœmy umowê, Entreri! W zamian mia³eœ obsypaæ nasze miasto bogactwami z najœwietniejszej gildii Calimportu. W tej chwili uwolnij moich ¿o³nierzy!~
-@10020 = ~Ach, ale¿ moja droga... Oni bynajmniej nie s¹ twoimi ¿o³nierzami... i nigdy nie byli. Twój kapitan nigdy nie dotar³ do Athkatli, gdy¿ mój sztylet zatopi³ siê w jego plecach, gdy tylko wyruszy³ w drogê.~
+@10020 = ~Ach, ale¿ moja droga... Oni bynajmniej nie s¹ twoimi ¿o³nierzami... i nigdy nie byli. Twój kapitan nigdy nie dotar³ do Athkatli, gdy¿ ledwie wyruszy³ w drogê, a ju¿ mój sztylet tkwi³ w jego plecach.~
 @10021 = ~Od tamtej pory to ja sprawujê kontrolê. Tak naprawdê nigdy nawet nie zakosztowa³aœ w³adzy.~
 @10022 = ~A co z: „Artemis Entreri dzia³a w pojedynkê”?~
 @10023 = ~Moja droga, jeœli chodzi o Calimport, korzystam z wszelkiej dostêpnej pomocy. Kiedy jednak sprawa staje siê osobista, dzia³am w pojedynkê. A teraz w³aœnie tak siê dzieje. Stanowisz zatem wyj¹tek od regu³y. Nie mo¿emy na to pozwoliæ, prawda?~
-@10024 = ~Ty potworze! Mieliœmy umowê! S³ono zap³acisz za tê pod³oœæ.~ [WARRIOR3]
+@10024 = ~Ty potworze! Mieliœmy umowê! S³ono zap³acisz za tê pod³oœæ.~
 @10025 = ~A zatem chodŸ i zakosztuj œmierci. Niech Pan Œmierci wska¿e ci szybkie zakoñczenie tej ¿a³osnej egzystencji.~
 @10026 = ~Czas dokoñczyæ dzie³a. Skoro Athkatla oczekuje na podró¿nych, muszê przygotowaæ siê do rozerwania kolejnych ogniw w tym ³añcuchu. Podró¿nicy nie maj¹ innego wyjœcia – w poszukiwaniu rozwi¹zania, musz¹ udaæ siê do Athkatli. Jeœli im siê nie powiedzie, ka¿dy obywatel tego miasta zginie z mojej rêki, a oni sami zostan¹ obdarci ze skóry.~
 @10027 = ~Wype³ni¹ swój obowi¹zek albo spotka ich bolesna œmieræ. Dopilnujê, by si³y Riatavin znalaz³y siê tu¿ za nimi, gotowe do uderzenia na Athkatlê.~
@@ -260,7 +262,7 @@ Wygl¹da na to, ¿e nelantherscy piraci zaatakowali Doki Athkatli bez wyraŸnego po
 @10152 = ~Gdy wk³adasz klucz do zamka, ten znika w niewielkim rozb³ysku œwiat³a, a drzwi otwieraj¹ siê same.~
 @10153 = ~Mieliœcie swoj¹ szansê. Teraz poka¿emy wam, czym jest ból.~
 @10154 = ~Jestem Pawe³ek! Zaraz poczujecie mój gnie... Ooo... A³a! To bola³o!~
-@10155 = ~Zwyciêstwo jest blisko, s³abeusze! Muahaha!~
+@10155 = ~Zwyciêstwo jest w zasiêgu rêki, s³abeusze! Muahaha!~
 @10156 = ~Mrrr... mrrr...~
 @10157 = ~Uda³o siê. Duchy zosta³y odes³ane do pó³sfery. Moje zadanie dobieg³o koñca.~
 @10158 = ~Dziêkujemy, szlachetny kap³anie Lathandera. Ta wioska ma wobec ciebie wielki d³ug wdziêcznoœci.~
